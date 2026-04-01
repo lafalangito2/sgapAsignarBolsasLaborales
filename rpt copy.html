@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Credencial - plantilla</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 12mm 14mm 12mm 14mm;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #111;
+      margin: 0;
+      background: #fff;
+      font-size: 12px;
+    }
+
+    .page {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .header {
+      margin-bottom: 14px;
+    }
+
+    .header-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    .header-table td {
+      vertical-align: top;
+    }
+
+    .header-left {
+      width: 20%;
+      text-align: left;
+      padding-right: 8px;
+    }
+
+    .header-right {
+      width: 80%;
+      text-align: left;
+      padding-left: 8px;
+    }
+
+    .header-left img {
+      max-width: 145px;
+      height: auto;
+      display: block;
+    }
+
+    .header-right .org {
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1.15;
+      margin-bottom: 2px;
+    }
+
+    .title {
+      text-align: center;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin: 14px 0 10px 0;
+      line-height: 1.18;
+      font-size: 10.5px;
+    }
+
+    p {
+      text-align: justify;
+      line-height: 1.18;
+      margin: 0 0 6px 0;
+    }
+
+    ul {
+      margin: 4px 0 8px 16px;
+      padding-left: 8px;
+      line-height: 1.18;
+    }
+
+    li {
+      margin-bottom: 2px;
+      text-align: left;
+    }
+
+    .meta,
+    .contact {
+      margin-top: 6px;
+      line-height: 1.18;
+    }
+
+    .meta div,
+    .contact div {
+      margin-bottom: 2px;
+    }
+
+    .fecha-firma {
+      margin-top: 12px;
+      margin-bottom: 8px;
+      text-align: left;
+    }
+
+    .signatures {
+      width: 100%;
+      margin-top: 0;
+    }
+
+    .signatures-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    .signatures-table td {
+      vertical-align: top;
+    }
+
+    .signature-left {
+      width: 50%;
+      text-align: left;
+      padding-right: 8px;
+    }
+
+    .signature-right {
+      width: 50%;
+      text-align: left;
+      padding-left: 8px;
+    }
+
+    .firma-espacio {
+      height: 34px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header">
+      <table class="header-table">
+        <tr>
+          <td class="header-left">
+            <img src="logo.png" alt="Logo Junta de Andalucía" />
+          </td>
+          <td class="header-right">
+            <BR><BR>  <BR>
+            <div class="org">CONSEJERÍA DE JUSTICIA, ADMINISTRACIÓN LOCAL Y FUNCIÓN PÚBLICA</div>
+            <div class="org">DIRECCIÓN GENERAL DE RECURSOS HUMANOS Y FUNCIÓN PÚBLICA</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+<BR>
+    <div class="title">
+      SELECCIÓN DE PERSONAL INTERINO AL AMPARO DEL ARTÍCULO 10.1.C) DEL ESTATUTO BÁSICO DEL EMPLEADO PÚBLICO
+    </div>
+
+    <p>
+      Por Resolución de esta Dirección General se ha autorizado el nombramiento de personal funcionario interino al amparo de lo establecido en el apartado c) del artículo 10.1 del Estatuto Básico del Empleado Público y en la vigente Ley del Presupuesto de la Comunidad Autónoma de Andalucía.
+    </p>
+<BR>
+    <p>
+      Para ello, se ha procedido a la selección de D/Dª <strong>${nombre}</strong>, con D.N.I. n.º <strong>${dni}</strong>, para su nombramiento como funcionario interino, asimilado al <strong>${cuerpo}, ${especialidad}</strong> de la Junta de Andalucía, para desempeñar el puesto <strong>${denominacion}</strong>, código <strong>${codigo}</strong>, del centro de destino <strong>${destino} de ${organismo}</strong> en la localidad de <strong>${localidad}</strong>, con duración <strong>${duracion}</strong>.
+    </p>
+<BR>
+    <p>
+      La persona titular de esta credencial deberá entregar en el Servicio de Personal correspondiente la siguiente documentación:
+    </p>
+<BR>    <ul>
+      <li>Fotocopia de D.N.I.</li>
+      <li>Certificado Médico oficial o informe clínico del facultativo de la Seguridad Social.</li>
+      <li>Original de Título Académico o copia compulsada del mismo.</li>
+      <li>Tarjeta o cualquier otro documento oficial en el que conste el número de afiliación a la Seguridad Social.</li>
+    </ul>
+<BR>
+    <div class="meta">
+      <div><strong>Tipo de agrupación:</strong> ${tipo_agrupacion}</div>
+      <div><strong>Motivo de Ingreso:</strong> ${motivo_ingreso}</div>
+      <div><strong>Procedencia:</strong> ${procedencia}</div>
+      <div><strong>Subtipo personal:</strong> ${subtipo_personal}</div>
+    </div>
+<BR>
+    <div class="contact">
+      <div><strong>Datos de contacto:</strong></div>
+      <div><strong>Teléfono:</strong> ${tlf}</div>
+      <div><strong>Email:</strong> ${mail}</div>
+    </div>
+<BR><BR>
+    <div class="fecha-firma">
+      Sevilla, a 20 de Septiembre de 2022
+    </div>
+
+    <div class="signatures">
+      <table class="signatures-table">
+        <tr>
+          <td class="signature-left">
+            <div><strong>Aceptación del/de la interesado/a</strong></div>
+          </td>
+          <td class="signature-right">
+            <div>El Jefe del Servicio de Planificación y</div>
+            <div>Gestión de Personal Funcionario,</div>
+            <div class="firma-espacio"></div>
+            <div><strong>Fdo.: Juan Antonio Fernández Garrido.</strong></div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

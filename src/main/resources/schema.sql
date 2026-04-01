@@ -1,0 +1,2 @@
+-- Esquema inicial SQLite
+-- Pendiente de completar en siguientes iteraciones.

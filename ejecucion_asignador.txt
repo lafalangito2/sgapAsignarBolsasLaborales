@@ -1,0 +1,80 @@
+==================================================
+INICIO PROCESO IMPORTACIÓN + ASIGNACIÓN
+==================================================
+[INFO] Directorio de ejecución: D:\worksapceVSCODE\asignador-bolsa
+[INFO] Base de datos SQLite: D:\worksapceVSCODE\asignador-bolsa\asignacion.sqlite
+[INFO] Log TXT: D:\worksapceVSCODE\asignador-bolsa\ejecucion_asignador.txt
+[INFO] Excel salida: D:\worksapceVSCODE\asignador-bolsa\resultado_asignacion.xlsx
+[INFO] Carpeta credenciales: D:\worksapceVSCODE\asignador-bolsa\credenciales
+[INFO] Conexión SQLite abierta
+[INFO] Creando / reinicializando esquema...
+[OK] Esquema preparado
+[INFO] Buscando ficheros de entrada en: D:\worksapceVSCODE\asignador-bolsa
+[INFO] Resultado búsqueda de ficheros:
+       - plazas:      plazas.xlsx
+       - presentados: presentados.xlsx
+       - parametros:  parametros.xlsx
+       - tramos:      2
+         * 1_tramo_pruebas.xlsx
+         * 4_tramo_pruebas.xlsx
+ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
+[OK] total_plazas_provincia recalculada. Provincias insertadas: 4
+--------------------------------------------------
+RESUMEN IMPORTACIÓN
+--------------------------------------------------
+Plazas encontradas:           SÍ
+Presentados encontrado:       SÍ
+Parámetros encontrado:        SÍ
+Nº archivos tramo detectados: 2
+Registros plaza insertados:   9
+Registros tramo insertados:   14
+Preferencias insertadas:      23
+Incidencias registradas:      0
+--------------------------------------------------
+[INFO] Iniciando algoritmo de asignación...
+[INFO] Registros de tramo a procesar: 14
+[INFO] Procesando DNI=11111111H | tramo=1 | orden=1 | estado=DISPONIBLE | provincias=SE
+[INFO] Procesando DNI=22222222J | tramo=1 | orden=2 | estado=DISPONIBLE | provincias=SE
+[INFO] Procesando DNI=33333333P | tramo=1 | orden=3 | estado=DISPONIBLE | provincias=GR
+[INFO] Procesando DNI=44444444A | tramo=1 | orden=4 | estado=DISPONIBLE | provincias=CO
+[INFO] Procesando DNI=55555555B | tramo=1 | orden=5 | estado=DISPONIBLE | provincias=MA, GR
+[INFO] Procesando DNI=66666666C | tramo=1 | orden=6 | estado=NO DISPONIBLE | provincias=SE
+[INFO] Procesando DNI=77777777D | tramo=1 | orden=7 | estado=DISPONIBLE | provincias=SE
+[INFO] Procesando DNI=12345678Z | tramo=1 | orden=8 | estado=DISPONIBLE | provincias=MA
+[INFO] Procesando DNI=12345678Z | tramo=4 | orden=1 | estado=DISPONIBLE | provincias=MA
+[INFO] Procesando DNI=23456789A | tramo=4 | orden=2 | estado=DISPONIBLE | provincias=MA
+[INFO] Procesando DNI=34567890B | tramo=4 | orden=3 | estado=DISPONIBLE | provincias=CO
+[INFO] Procesando DNI=45678901C | tramo=4 | orden=4 | estado=DISPONIBLE | provincias=SE, CO
+[INFO] Procesando DNI=56789012D | tramo=4 | orden=5 | estado=NO DISPONIBLE | provincias=GR
+[INFO] Procesando DNI=67890123E | tramo=4 | orden=6 | estado=DISPONIBLE | provincias=GR
+--------------------------------------------------
+RESUMEN ASIGNACIÓN
+--------------------------------------------------
+DNI procesados:               14
+Asignados:                    3
+Asignados indultados:         0
+Excluidos:                    8
+No asignados:                 1
+No asignados num.plazas:      0
+No asignados no disponible:   2
+Errores de solicitud:         5
+--------------------------------------------------
+[INFO] Generando Excel de salida...
+[OK] Excel generado correctamente
+[INFO] Generando PDFs de credenciales...
+com.openhtmltopdf.load INFO:: TIME: parse stylesheets 137ms
+com.openhtmltopdf.match INFO:: Matcher created with 184 selectors
+com.openhtmltopdf.general INFO:: Using fast-mode renderer. Prepare to fly.
+com.openhtmltopdf.load INFO:: TIME: parse stylesheets 0ms
+com.openhtmltopdf.match INFO:: Matcher created with 184 selectors
+com.openhtmltopdf.general INFO:: Using fast-mode renderer. Prepare to fly.
+com.openhtmltopdf.load INFO:: TIME: parse stylesheets 1ms
+com.openhtmltopdf.match INFO:: Matcher created with 184 selectors
+com.openhtmltopdf.general INFO:: Using fast-mode renderer. Prepare to fly.
+[OK] PDFs de credenciales generados: 3
+[INFO] Generando PDFs de oficio...
+[OK] PDFs de oficio generados: 2
+[OK] Commit final realizado
+==================================================
+FIN PROCESO
+==================================================
